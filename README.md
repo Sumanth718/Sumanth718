@@ -1,8 +1,8 @@
 <div align="center">
 
-![Sai Sumanth Moparthi — Cybersecurity & Cloud Engineering](assets/hero.svg)
+![Sai Sumanth Moparthi — Cybersecurity and Cloud Engineering](assets/hero.svg)
 
-### Cybersecurity · Cloud Computing · Security Automation
+### `CYBERSECURITY` × `CLOUD COMPUTING` × `SECURITY AUTOMATION`
 
 Building secure infrastructure, practical detection systems, and resilient cloud solutions.
 
@@ -12,41 +12,56 @@ Building secure infrastructure, practical detection systems, and resilient cloud
 
 ## `> whoami`
 
-I'm **Sai Sumanth Moparthi**, focused on **cybersecurity, cloud computing, and security engineering**. I enjoy building tools that make infrastructure more secure, observable, and reliable—from detection rules to cloud-native systems.
+I'm **Sai Sumanth Moparthi**, focused on cybersecurity, cloud computing, and security engineering. I build and explore tools for security monitoring, cloud configuration assessment, infrastructure automation, and system observability.
 
-## `> focus --areas`
+## `> dashboard --status`
 
 <div align="center">
 
-![Security, Cloud, Automation](assets/focus.svg)
+![SOC dashboard](assets/soc.svg)
+
+![Cloud infrastructure dashboard](assets/cloud.svg)
 
 </div>
 
 ## `> ls featured-projects/`
 
-| Project | What it demonstrates |
-| :--- | :--- |
-| [**SOC Detection Engine**](https://github.com/Sumanth718/soc-detection-engine) | Python-based security detection with YAML rules and automated tests. |
-| [**SecureCloud**](https://github.com/Sumanth718/securecloud) | Privacy-preserving cloud storage using blockchain concepts. |
-| [**LoRaWAN-Devinci**](https://github.com/Sumanth718/LoraWAN-Devinci) | Virtual LoRaWAN gateway simulation and observability using ChirpStack, InfluxDB, and Grafana. |
-| [**Rust Bootcamp**](https://github.com/Sumanth718/rust_bootcamp) | Systems programming practice in Rust. |
-
-## `> cat toolkit.txt`
-
-**Security:** SOC monitoring · Detection engineering · SIEM · IAM · Security automation  
-**Cloud & infrastructure:** AWS · Google Cloud · Docker · Kubernetes · Terraform  
-**Programming & operations:** Python · Bash · Git · Linux · YAML
-
-## `> git activity`
-
 <div align="center">
 
-![GitHub contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=Sumanth718&bg_color=0b1220&color=7dd3fc&line=22d3ee&point=a78bfa&area=true&hide_border=true)
+[![SOC DETECTION ENGINE](assets/project-1.svg)](https://github.com/Sumanth718/soc-detection-engine)
+
+[![AWS SECURITY SCANNER](assets/project-2.svg)](https://github.com/Sumanth718/aws-security-scanner)
+
+[![AWS SECURE BASELINE](assets/project-3.svg)](https://github.com/Sumanth718/aws-secure-baseline)
+
+[![SECURECLOUD](assets/project-4.svg)](https://github.com/Sumanth718/securecloud)
+
+[![LORAWAN GATEWAY](assets/project-5.svg)](https://github.com/Sumanth718/LoraWAN-Devinci)
+
+[![PORTFOLIO](assets/project-6.svg)](https://github.com/Sumanth718/portfolio)
 
 </div>
 
----
+## `> cat toolkit.txt`
 
+| Domain | Tools and technologies |
+| :-- | :-- |
+| **Cybersecurity** | SOC monitoring · SIEM · detection engineering · IAM · security automation |
+| **Cloud & infrastructure** | AWS · Google Cloud · Terraform · Docker · Kubernetes |
+| **Engineering** | Python · Bash · Git · Linux · YAML |
+| **Observability** | Grafana · InfluxDB · cloud monitoring |
+
+## `> git activity --live`
+
+<div align="center">
+
+![GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Sumanth718&bg_color=0b1220&color=7dd3fc&line=22d3ee&point=a78bfa&area=true&hide_border=true)
+
+</div>
+
+> Activity graph is provided by an external service and may occasionally be unavailable. GitHub's built-in contribution calendar and pinned repository cards remain below this README and cannot be restyled.
+
+---
 <div align="center">
 
 **SECURE BY DESIGN · BUILT TO SCALE**
