@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img" aria-label="Sai Sumanth Moparthi, Cybersecurity and Cloud Engineering">
+ <defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#08111f"/><stop offset="1" stop-color="#14213b"/></linearGradient>
+  <linearGradient id="line"><stop stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+  <style>
+   .pulse{animation:pulse 2.8s ease-in-out infinite;transform-origin:center}.dash{stroke-dasharray:12 9;animation:move 8s linear infinite}.appear{animation:appear 1.2s ease-out both}@keyframes pulse{50%{opacity:.3}}@keyframes move{to{stroke-dashoffset:-168}}@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+ </defs>
+ <rect width="1000" height="330" rx="24" fill="url(#bg)"/>
+ <g stroke="#27415c" opacity=".4"><path d="M0 55H1000M0 110H1000M0 165H1000M0 220H1000M0 275H1000M80 0V330M180 0V330M280 0V330M380 0V330M480 0V330M580 0V330M680 0V330M780 0V330M880 0V330M980 0V330"/></g>
+ <rect x="28" y="24" width="944" height="282" rx="16" fill="none" stroke="#2c526b"/>
+ <circle class="pulse" cx="65" cy="55" r="7" fill="#34d399"/><text x="85" y="61" font-size="16" fill="#8fe6d0" font-family="monospace">SYSTEM ONLINE</text>
+ <text class="appear" x="65" y="136" font-size="48" font-weight="800" fill="#f1f5f9" font-family="Arial,sans-serif">SAI SUMANTH</text>
+ <text class="appear" x="65" y="190" font-size="48" font-weight="800" fill="#f1f5f9" font-family="Arial,sans-serif">MOPARTHI</text>
+ <rect x="65" y="211" width="440" height="4" rx="2" fill="url(#line)"/>
+ <text x="65" y="246" font-size="21" fill="#7dd3fc" font-family="monospace">CYBERSECURITY  ×  CLOUD ENGINEERING</text>
+ <text x="65" y="279" font-size="15" fill="#a8b9cb" font-family="monospace">SECURE BY DESIGN  //  BUILT TO SCALE</text>
+ <g fill="none" stroke="url(#line)" stroke-width="2"><circle cx="805" cy="167" r="94" opacity=".4"/><circle cx="805" cy="167" r="68" opacity=".65"/><path class="dash" d="M720 167h170M805 82v170M741 103l128 128M869 103L741 231"/></g>
+ <path d="M805 118l43 18v34c0 34-25 55-43 65-18-10-43-31-43-65v-34z" fill="#0e2236" stroke="#22d3ee" stroke-width="3"/><path d="M785 170l15 15 27-32" stroke="#34d399" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
